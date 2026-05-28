@@ -6,7 +6,8 @@ LexRwanda is an AI-powered legal information assistant that helps Rwandan citize
 
 **Hackathon Track:** Governance & Collaboration  
 **Built for:** ALU Claude Builder Club Hackathon · Kigali, May 2026  
-**Live Demo:** https://lexrwanda.vercel.app
+**Live Demo:** https://lexrwanda.onrender.com  
+**API:** https://lexrwanda-api.onrender.com
 
 ---
 
@@ -208,11 +209,13 @@ npm run dev
 
 ## Deployment
 
-See **[DEPLOY.md](DEPLOY.md)** for full Render + Vercel deployment instructions.
+| Service | URL |
+|---------|-----|
+| Frontend | https://lexrwanda.onrender.com |
+| Backend API | https://lexrwanda-api.onrender.com |
+| API Docs | https://lexrwanda-api.onrender.com/docs |
 
-Quick summary:
-- **Backend** → Render (free web service, Python)
-- **Frontend** → Vercel (free, Next.js)
+See **[DEPLOY.md](DEPLOY.md)** for full deployment instructions.
 
 ---
 
@@ -280,3 +283,7 @@ MIT — built to be forked, extended, and deployed for other jurisdictions.
 
 *Built for the ALU Claude Builder Club Hackathon — Kigali, May 2026*  
 *Inspired by Dario Amodei's "Machines of Loving Grace"*
+
+---
+
+**Live:** https://lexrwanda.onrender.com · **API:** https://lexrwanda-api.onrender.com
